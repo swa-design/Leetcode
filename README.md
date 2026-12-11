@@ -15,4 +15,5 @@ A collection of my LeetCode problem solutions implemented. Documenting my DSA jo
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0584-find-customer-referee](https://github.com/swa-design/Leetcode/tree/main/0584-find-customer-referee/) | Easy |
+| [0595-big-countries](https://github.com/swa-design/Leetcode/tree/main/0595-big-countries/) | Easy |
 <!---LeetCode Topics End-->
