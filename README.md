@@ -11,6 +11,7 @@ A collection of my LeetCode problem solutions implemented. Documenting my DSA jo
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/swa-design/Leetcode/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/swa-design/Leetcode/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -24,4 +25,8 @@ A collection of my LeetCode problem solutions implemented. Documenting my DSA jo
 | [1661-average-time-of-process-per-machine](https://github.com/swa-design/Leetcode/tree/main/1661-average-time-of-process-per-machine/) | Easy |
 | [1683-invalid-tweets](https://github.com/swa-design/Leetcode/tree/main/1683-invalid-tweets/) | Easy |
 | [1757-recyclable-and-low-fat-products](https://github.com/swa-design/Leetcode/tree/main/1757-recyclable-and-low-fat-products/) | Easy |
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/swa-design/Leetcode/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 <!---LeetCode Topics End-->
