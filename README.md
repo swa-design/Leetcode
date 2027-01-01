@@ -30,6 +30,7 @@ A collection of my LeetCode problem solutions implemented. Documenting my DSA jo
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/swa-design/Leetcode/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0217-contains-duplicate](https://github.com/swa-design/Leetcode/tree/main/0217-contains-duplicate/) | Easy |
+| [1834-single-threaded-cpu](https://github.com/swa-design/Leetcode/tree/main/1834-single-threaded-cpu/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -46,4 +47,9 @@ A collection of my LeetCode problem solutions implemented. Documenting my DSA jo
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0217-contains-duplicate](https://github.com/swa-design/Leetcode/tree/main/0217-contains-duplicate/) | Easy |
+| [1834-single-threaded-cpu](https://github.com/swa-design/Leetcode/tree/main/1834-single-threaded-cpu/) | Medium |
+## Heap (Priority Queue)
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1834-single-threaded-cpu](https://github.com/swa-design/Leetcode/tree/main/1834-single-threaded-cpu/) | Medium |
 <!---LeetCode Topics End-->
