@@ -33,6 +33,7 @@ A collection of my LeetCode problem solutions implemented. Documenting my DSA jo
 | [0026-remove-duplicates-from-sorted-array](https://github.com/swa-design/Leetcode/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0217-contains-duplicate](https://github.com/swa-design/Leetcode/tree/main/0217-contains-duplicate/) | Easy |
 | [1834-single-threaded-cpu](https://github.com/swa-design/Leetcode/tree/main/1834-single-threaded-cpu/) | Medium |
+| [1996-the-number-of-weak-characters-in-the-game](https://github.com/swa-design/Leetcode/tree/main/1996-the-number-of-weak-characters-in-the-game/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -50,8 +51,21 @@ A collection of my LeetCode problem solutions implemented. Documenting my DSA jo
 | ------- | ------- |
 | [0217-contains-duplicate](https://github.com/swa-design/Leetcode/tree/main/0217-contains-duplicate/) | Easy |
 | [1834-single-threaded-cpu](https://github.com/swa-design/Leetcode/tree/main/1834-single-threaded-cpu/) | Medium |
+| [1996-the-number-of-weak-characters-in-the-game](https://github.com/swa-design/Leetcode/tree/main/1996-the-number-of-weak-characters-in-the-game/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1834-single-threaded-cpu](https://github.com/swa-design/Leetcode/tree/main/1834-single-threaded-cpu/) | Medium |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1996-the-number-of-weak-characters-in-the-game](https://github.com/swa-design/Leetcode/tree/main/1996-the-number-of-weak-characters-in-the-game/) | Medium |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1996-the-number-of-weak-characters-in-the-game](https://github.com/swa-design/Leetcode/tree/main/1996-the-number-of-weak-characters-in-the-game/) | Medium |
+## Monotonic Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1996-the-number-of-weak-characters-in-the-game](https://github.com/swa-design/Leetcode/tree/main/1996-the-number-of-weak-characters-in-the-game/) | Medium |
 <!---LeetCode Topics End-->
