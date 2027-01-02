@@ -7,11 +7,13 @@ A collection of my LeetCode problem solutions implemented. Documenting my DSA jo
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/swa-design/Leetcode/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/swa-design/Leetcode/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/swa-design/Leetcode/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/swa-design/Leetcode/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/swa-design/Leetcode/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
